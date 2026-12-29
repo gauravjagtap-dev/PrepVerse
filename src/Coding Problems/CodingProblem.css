@@ -1,0 +1,206 @@
+/* Midnight Purple Glow Theme for Coding Problem Pages */
+
+.cx {
+  margin: 0;
+  padding: 40px;
+  font-family: 'Inter', sans-serif;
+  background-color : #030315;
+  color: #f3f4f6;
+  min-height: 100vh;
+}
+
+.l,
+.crazy-heading {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #ff99ff; /* Base pink */
+  text-align: center;
+  margin-bottom: 40px;
+  animation: glow 2.5s ease-in-out infinite alternate;
+  letter-spacing: 2px;
+  text-shadow:
+    0 0 5px #ff99ff,
+    0 0 10px #ff66ff,
+    0 0 20px #cc66ff,
+    0 0 40px #9933ff,
+    0 0 60px #6600ff;
+}
+
+@keyframes glow {
+  from {
+    text-shadow:
+      0 0 5px #ff99ff,
+      0 0 10px #ff66ff,
+      0 0 20px #cc66ff,
+      0 0 40px #9933ff,
+      0 0 60px #6600ff;
+  }
+  to {
+    text-shadow:
+      0 0 10px #ffccff,
+      0 0 20px #ff99ff,
+      0 0 30px #cc99ff,
+      0 0 50px #9966ff,
+      0 0 80px #6600ff;
+  }
+}
+
+
+.problem-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.problem-card {
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 240, 255, 0.15);
+  transition: all 0.4s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0, 240, 255, 0.35);
+}
+
+.problem-title {
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.solve-button {
+  padding: 10px 20px;
+  background: #00f0ff;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.solve-button:hover {
+  background: #00cfe8;
+  transform: scale(1.05);
+}
+
+.problem-section {
+  padding: 40px;
+  width: 90%;
+  max-width: 1400px; /* Increased from 1000px */
+  margin: 40px auto;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 240, 255, 0.25);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+
+.problem-section h2 {
+  font-size: 2rem;
+  color: #e9d5ff;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.problem-section h4 {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #c084fc;
+  font-weight: 600;
+}
+
+.problem-section pre {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 14px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  color: #d1d5db;
+}
+
+.language-select label,
+.language-select select {
+  font-size: 1rem;
+  color: #e5e7eb;
+}
+
+.language-select select {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: #1e1b2e;
+  color: #f3f4f6;
+  border: 1px solid #8257e6;
+}
+
+.back-button,
+.run-button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  margin-top: 20px;
+}
+
+.back-button {
+  background: #2a2e3f;
+  color: #fff;
+}
+
+.back-button:hover {
+  background: #3b3f51;
+}
+
+.run-button {
+  background: #22c55e;
+  color: white;
+  margin-left: 10px;
+}
+
+.run-button:hover {
+  background: #16a34a;
+}
+
+.verdict-box {
+  margin-top: 30px;
+  padding: 18px;
+  background: rgba(34, 197, 94, 0.1);
+  border-left: 5px solid #22c55e;
+  border-radius: 10px;
+  color: #bbf7d0;
+}
+.solution-toggle-button {
+  margin-top: 1rem;
+  padding: 8px 16px;
+  font-weight: bold;
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.solution-toggle-button:hover {
+  background-color: #666;
+}
+
+.solution-box {
+  margin-top: 1rem;
+  background-color: #1e1e1e;
+  color: #eaeaea;
+  padding: 1rem;
+  border-radius: 6px;
+  font-family: monospace;
+}
