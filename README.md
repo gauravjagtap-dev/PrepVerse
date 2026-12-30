@@ -1,70 +1,180 @@
-# Getting Started with Create React App
+# Prepverse 🚀
+### Your All-in-One Placement Preparation Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Prepverse is a web-based placement preparation platform designed to help students prepare for technical interviews, coding assessments, aptitude tests, and resume screening through a single interface.
 
-## Available Scripts
+It combines AI-powered interview evaluation, coding practice, resume analysis, and aptitude preparation into one platform.
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+### 1. AI Mock Interview
+- Role-based interview question selection.
+- Interactive mock interview experience.
+- Saves interview responses and session details.
+- AI-powered evaluation using Google Gemini.
+- Comprehensive SWOT analysis:
+  - Strengths
+  - Weaknesses
+  - Opportunities
+  - Threats
+- Personalized performance feedback.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 2. Coding Practice
+- Programming questions for practice.
+- Integrated code editor.
+- Supports C++, Java, and Python.
+- Executes submitted code against predefined test cases.
+- Displays Passed or Failed verdicts.
+- Stores coding submissions in MongoDB.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+*Current implementation evaluates the first configured test case for each problem.*
 
-### `npm test`
+### 3. AI Resume Analyzer
+- Resume PDF upload.
+- AI-powered resume analysis using Google Gemini.
+- ATS readiness score.
+- Resume strengths and weaknesses.
+- Missing keywords and skills identification.
+- Formatting and section-completeness evaluation.
+- Actionable improvement suggestions.
+- ATS-friendly rewrite recommendations.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 4. Aptitude Practice
+- Multiple-choice aptitude questions.
+- Interactive question practice.
+- Automatic score calculation.
+- No countdown timer currently implemented.
 
-### `npm run build`
+## 🛠️ Technology Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Frontend
+- React.js
+- JavaScript
+- React Router
+- Tailwind CSS
+- Bootstrap
+- Framer Motion
+- Three.js / React Three Fiber
+- Axios
+- Recharts
+- MediaPipe
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### AI Integration
+- Google Gemini API
+- Gemini 2.5 Flash — Interview evaluation
+- Gemini 2.0 Flash — Resume analysis
 
-### `npm run eject`
+### Authentication
+- JSON Web Tokens (JWT)
+- Passport.js
+- Google OAuth 2.0
+- bcryptjs
+- Express Session
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Code Execution
+- C++ (g++)
+- Java (javac / java)
+- Python
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🏗️ Project Architecture
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Prepverse uses a React frontend supported by four separate Express.js backend services.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Service | Responsibility |
+|---|---|
+| Chatbot-Backend | Interview questions, answer storage and AI evaluation |
+| Coding-Backend | Coding problems, code execution and submission evaluation |
+| Login-Backend | User registration, login and Google OAuth |
+| Resume-Backend | Resume upload and AI-powered analysis |
 
-## Learn More
+MongoDB is used by the Chatbot, Coding, and Login backends based on the verified implementation. MongoDB usage in the Resume backend has not been established.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📁 Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The project is organized into a frontend and four feature-specific backend services:
 
-### Code Splitting
+```text
+Prepverse/
+│
+├── frontend/
+│
+├── Chatbot-Backend/
+│
+├── Coding-Backend/
+│
+├── Login-Backend/
+│
+├── Resume-Backend/
+│
+└── README.md
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+*Folder names are illustrative; adjust them to match the actual repository structure.*
 
-### Analyzing the Bundle Size
+## ⚙️ Project Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Prerequisites
+- Node.js and npm
+- MongoDB
+- Git
+- Python
+- Java JDK
+- GCC / G++ compiler
+- Required API credentials for AI features
 
-### Making a Progressive Web App
+### Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Clone the repository:
 
-### Advanced Configuration
+```bash
+git clone https://github.com/gauravjagtap-dev/Prepverse.git
+cd Prepverse
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Install dependencies separately in the frontend and each backend directory:
 
-### Deployment
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Configure the required environment variables in the respective backend `.env` files before starting the services.
 
-### `npm run build` fails to minify
+Start each service using its configured start script. Refer to its `package.json` and server configuration for the appropriate command and port.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Note:** Detailed environment-variable templates and exact startup commands will be added after verifying each service's configuration.
+
+## 🚧 Current Project Status
+
+- Frontend and backend modules are implemented.
+- Basic coding execution and test-case evaluation are implemented.
+- AI-powered interview and resume analysis are implemented.
+- The project currently runs locally.
+- Public deployment is not yet available.
+
+## 🔮 Future Improvements
+
+- Secure sandboxed code execution.
+- Support for multiple test cases per submission.
+- Execution time and memory limits.
+- Improved authentication and session security.
+- More aptitude questions and timed assessments.
+- Deployment of frontend and backend services.
+
+## 👨‍💻 Developer
+
+**Gaurav Jagtap**
+
+Computer Engineering Student | Aspiring Software Developer
+
+- GitHub: https://github.com/gauravjagtap-dev
+- LinkedIn: https://www.linkedin.com/in/gaurav-jagtap-27b527408/
+
+---
+
+*Prepverse — Prepare smarter. Practice better. Perform confidently.*
